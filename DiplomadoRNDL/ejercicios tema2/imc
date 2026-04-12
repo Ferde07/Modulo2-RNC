@@ -1,0 +1,29 @@
+def calcular_imc(peso_kg,altura_m):
+    imc=(peso_kg/altura_m**2)
+    return imc
+calcular_imc(70,1.74)
+def peso_saludable(imc):
+    imc= imc <= 24.5 or imc >= 18.5
+def tiene_sobrepeso(imc):
+    imc= imc >= 25
+def tiene_bajo_peso(imc):
+    imc= imc < 18.5
+def calcular_calorias_diarias(peso_kg,altura_cm,edad,es_hombre):
+   
+    calorias_hombre = 88.362 + (13.397 * peso_kg) + (4.799 * altura_cm) - (5.677 * edad)
+    calorias_mujer = 447.593 + (9.247 * peso_kg) + (3.098 * altura_cm) - (4.330 * edad)
+  
+    return print("tus calorias",es_hombre * calorias_hombre + (1 - es_hombre) * calorias_mujer)
+ 
+   
+calcular_calorias_diarias(70,175,25,False)
+def calcular_agua_diaria(peso_kg):
+    ml_agua = peso_kg * 35 
+    litros_agua = ml_agua / 1000 
+
+    return print("los litros",litros_agua) 
+calcular_agua_diaria(70)
+def calcular_ritmo_cardiaco(edad):
+    return 220-edad
+  
+
